@@ -89,23 +89,7 @@ Here are some areas I'm exploring through hands-on projects:
 
 ---
 
-## 📈 GitHub Statistics
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=stephy-ve&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=stephy-ve&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
-<div align="center">
-
-<img width="80%" src="https://streak-stats.demolab.com?user=stephy-ve&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
 
 ## 🎯 My Goal
 
