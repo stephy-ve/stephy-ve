@@ -1,5 +1,3 @@
-::: {align="center"}
-`<img src="assets/data-analytics-3d.svg" alt="Animated 3D Data Analytics illustration" width="100%" />`{=html}
 
 # Hi, I'm Stephy! 👋
 
